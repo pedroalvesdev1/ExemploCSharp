@@ -1,0 +1,42 @@
+D:\Proa\Nova pasta\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.exe
+D:\Proa\Nova pasta\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.deps.json
+D:\Proa\Nova pasta\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.runtimeconfig.json
+D:\Proa\Nova pasta\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.dll
+D:\Proa\Nova pasta\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.pdb
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.AssemblyInfoInputs.cache
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.AssemblyInfo.cs
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.csproj.CoreCompileInputs.cache
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.dll
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\refint\ExemplosCSharp.dll
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.pdb
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.genruntimeconfig.cache
+D:\Proa\Nova pasta\ExemplosCSharp\obj\Debug\net8.0\ref\ExemplosCSharp.dll
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.AssemblyInfoInputs.cache
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.AssemblyInfo.cs
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.csproj.CoreCompileInputs.cache
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.dll
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\refint\ExemplosCSharp.dll
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.pdb
+D:\Proa\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.exe
+D:\Proa\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.deps.json
+D:\Proa\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.runtimeconfig.json
+D:\Proa\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.dll
+D:\Proa\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.pdb
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.genruntimeconfig.cache
+D:\Proa\C#\ExemplosCSharp\obj\Debug\net8.0\ref\ExemplosCSharp.dll
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.exe
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.deps.json
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.runtimeconfig.json
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.dll
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\bin\Debug\net8.0\ExemplosCSharp.pdb
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.AssemblyInfoInputs.cache
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.AssemblyInfo.cs
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.dll
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\refint\ExemplosCSharp.dll
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.pdb
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ExemplosCSharp.genruntimeconfig.cache
+C:\Users\Aluno\Documents\C#\ExemplosCSharp\obj\Debug\net8.0\ref\ExemplosCSharp.dll
